@@ -319,7 +319,26 @@ main > .section:first-of-type {
 /* section metadata */
 main .section.light,
 main .section.highlight {
-  background-color: var(--light-color);
-  margin: 0;
-  padding: 40px 0;
+  background-color: yellow
+}
+
+.section.yellow{
+  background-color: yellow;
+}
+
+.section.red{
+  background-color: red;
+}
+.section.green{
+  background-color: green;
+}
+.section.white-text{
+  color: white;
+}
+.section.violet-text{
+  color: violet;
+}
+
+.blue{
+  background-color: blue;
 }
